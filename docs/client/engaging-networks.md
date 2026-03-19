@@ -65,31 +65,6 @@ For a more scalable approach, modify your EN page template's `<head>` section to
 
 Where `{current_page_url}` is the full URL of the current page. In Engaging Networks, you can construct this using the available template variables for the page URL.
 
-#### Option C: JavaScript Injection
-
-If you can't modify the template `<head>` directly, you can use JavaScript to update the OG image tag:
-
-```html
-<script>
-(function() {
-  var ogImage = document.querySelector('meta[property="og:image"]');
-  var pageUrl = window.location.href;
-  var shareThumbUrl = 'https://use.sharethumb.io/og/' + encodeURIComponent(pageUrl);
-
-  if (ogImage) {
-    ogImage.setAttribute('content', shareThumbUrl);
-  } else {
-    var meta = document.createElement('meta');
-    meta.setAttribute('property', 'og:image');
-    meta.setAttribute('content', shareThumbUrl);
-    document.head.appendChild(meta);
-  }
-})();
-</script>
-```
-
-> **Note:** JavaScript-based OG tag modification may not work with all social platform crawlers, as some do not execute JavaScript. The template-level approach (Option B) is preferred.
-
 ### Step 4: Test Your Integration
 
 1. Copy the full URL of one of your EN pages.

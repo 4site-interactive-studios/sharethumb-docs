@@ -1,5 +1,7 @@
 # ShareThumb Documentation
 
+> **BETA:** This documentation is currently in beta. Content may be incomplete or subject to change. If you find any issues, please contact support@4sitestudios.com.
+
 **Dynamic Social Media Thumbnails For Your Website**
 
 ShareThumb automatically generates branded, customizable social preview images (OG images) when your content is shared on social media. Instead of generic or missing previews, your links appear with professional, on-brand social cards across Facebook, LinkedIn, Twitter/X, Discord, Slack, WhatsApp, iMessage, and more.
