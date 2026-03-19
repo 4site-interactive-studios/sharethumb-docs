@@ -82,18 +82,6 @@ Where `{current_page_url}` is the full URL of the current page. In Engaging Netw
 
 Engaging Networks pages often include built-in social sharing buttons. These buttons share the page URL, and the social platform fetches the OG image from that URL. As long as your OG image meta tag points to ShareThumb, the branded thumbnail will appear when supporters use these sharing buttons.
 
-## Common Engaging Networks Page Types
-
-ShareThumb works with all EN page types:
-
-| Page Type | How ShareThumb Helps |
-|-----------|---------------------|
-| **Advocacy Actions** | Generates cards with the action title, making shares more compelling and increasing supporter participation. |
-| **Donation Pages** | Creates branded previews that build trust and credibility when donors share your campaign. |
-| **Email Signups** | Produces eye-catching cards that encourage more sign-ups when shared by existing supporters. |
-| **Event Pages** | Generates event-specific cards with the event title and your branding. |
-| **Thank You Pages** | Creates shareable "I just took action" cards that supporters can share after completing an action. |
-
 ## Tips for Best Results
 
 - **Use descriptive page titles** — ShareThumb pulls the page `<title>` tag for the social card headline. Make titles clear and compelling.
